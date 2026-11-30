@@ -31,7 +31,7 @@ dependencies {
   implementation("io.ratpack:ratpack-core:1.9.0")
   implementation("com.fasterxml.jackson.core:jackson-annotations:2.23")
   implementation("io.ktor:ktor-server-netty:3.6.2")
-  implementation("io.ktor:ktor-server-jetty-jakarta:3.6.1")
+  implementation("io.ktor:ktor-server-jetty-jakarta:3.6.2")
   implementation("io.vertx:vertx-web:5.2.3")
   implementation(platform("org.http4k:http4k-bom:6.61.0.0"))
   implementation("org.http4k:http4k-core")
