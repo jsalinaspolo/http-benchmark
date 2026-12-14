@@ -20,7 +20,7 @@ dependencies {
   implementation("org.slf4j:slf4j-api:2.0.20")
   implementation("ch.qos.logback:logback-classic:1.6.8")
   implementation("org.slf4j:log4j-over-slf4j:2.0.20")
-  implementation("org.eclipse.jetty:jetty-server:12.1.15")
+  implementation("org.eclipse.jetty:jetty-server:12.1.16")
   implementation("org.eclipse.jetty:jetty-webapp:11.0.25")
   implementation("org.eclipse.jetty.websocket:websocket-servlet:11.0.26")
   implementation("io.netty:netty-all:4.2.21.Final")
