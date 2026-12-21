@@ -1,5 +1,5 @@
 plugins {
-  kotlin("jvm") version "2.4.21"
+  kotlin("jvm") version "2.5.0"
   id("idea")
   id("org.jlleitschuh.gradle.ktlint") version "11.5.1"
   id("me.champeau.jmh") version "0.7.3"
